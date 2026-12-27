@@ -1,0 +1,42 @@
+{
+ "name": "Caltex",
+ "short_name": "Caltex",
+ "description": "Un cal care livrează comenzi Altex prin București.",
+ "lang": "ro",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "any",
+ "background_color": "#1d1b14",
+ "theme_color": "#1d1b14",
+ "icons": [
+  {
+   "src": "pictograma-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "pictograma-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "pictograma-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "pictograma-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
