@@ -2,7 +2,7 @@
 
 Un joc 3D în browser: un cal livrează comenzi prin București. Merge pe calculator și pe telefon.
 
-Jocul e o glumă făcută de fani, fără scop comercial și fără nicio legătură cu Altex sau Cargus. Siglele aparțin firmelor lor.
+Jocul e o glumă făcută de fani, fără scop comercial și fără nicio legătură cu firmele care apar în el. Siglele aparțin firmelor lor.
 
 ## Credite
 | Ce | Autor | Licență |
