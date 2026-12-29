@@ -146,3 +146,9 @@ DejaVu Serif Bold (contururile literelor de pe Socului Kebap)
 https://dejavu-fonts.github.io
 Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is a trademark of Bitstream, Inc.
 DejaVu changes are in public domain. Licenta: https://dejavu-fonts.github.io/License.html
+
+
+Muzica din clubul Caramel Unicorn: „Funky House” de Of Far Different Nature
+https://opengameart.org/content/funky-house
+Licenta: CC0 1.0 (domeniu public), https://creativecommons.org/publicdomain/zero/1.0/
+Modificari: taiata ca bucla si comprimata.

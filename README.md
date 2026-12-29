@@ -14,4 +14,4 @@ Jocul e o glumă făcută de fani, fără scop comercial și fără nicio legăt
 
 Textele licențelor pentru three.js, meshoptimizer și font sunt în LICENTE.txt.
 
-Modelul calului a fost modificat: texturi, coamă, coadă, mușchi și mișcări noi. „Hus hus hus”, „faah” și muzica sunt tăiate din clipuri virale de pe internet.
+Modelul calului a fost modificat: texturi, coamă, coadă, mușchi și mișcări noi. „Hus hus hus”, „faah” și muzica sunt tăiate din clipuri virale de pe internet. Muzica din clubul Caramel Unicorn este „Funky House” de Of Far Different Nature, licență CC0 (https://opengameart.org/content/funky-house).
