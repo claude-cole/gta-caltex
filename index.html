@@ -86,7 +86,7 @@ kbd{font:inherit;font-size:13px;font-weight:700;padding:8px 10px;border-radius:8
 .tactil #harta{left:var(--st);top:var(--su);bottom:auto;width:118px;height:118px}.tactil #stare{left:calc(var(--st) + 128px);top:calc(var(--su) + 6px);bottom:auto;gap:5px;font-size:13px;max-width:104px;line-height:1.2}.tactil #stare b{font-size:16px}
 .tactil #info{left:var(--st);top:calc(var(--su) + 126px);width:118px;height:44px;background:var(--placa)}
 .tactil #comenzi{right:var(--dr);top:var(--su)}.tactil .loc{padding:4px;gap:6px}.tactil .loc .ic{width:46px;height:46px}.tactil .loc.gol{width:46px;height:18px}.tactil .loc .tx{display:none;max-width:118px;padding-left:5px}.tactil .loc.urmarita .tx{display:flex}
-.tactil #degete{right:var(--dr);bottom:var(--jo);flex-direction:row;align-items:flex-end;gap:14px}.tactil #degete button{width:82px;height:82px}.tactil #degete button[data-deg=fuga]{width:96px;height:96px;font-size:16px}
+.tactil #degete{right:var(--dr);bottom:var(--jo);flex-direction:row;align-items:flex-end;gap:14px}.tactil #degete button{width:82px;height:82px}.tactil #degete button[data-deg=jos]{position:absolute;right:7px;bottom:110px;display:grid;place-content:center;justify-items:center;line-height:1.1}#degete button[hidden]{display:none!important}.tactil #degete button[data-deg=fuga]{width:96px;height:96px;font-size:16px}
 #maneta[hidden]{display:none}#maneta{transition:opacity .2s}#maneta.baza{left:calc(var(--st) + 84px);top:auto;bottom:calc(var(--jo) + 14px);margin:0 0 0 -60px;opacity:.6}
 .tactil #prompt{height:54px;padding:0 20px;max-width:calc(100vw - 24px)}.tactil .bula{zoom:.8}.tactil #jos{pointer-events:none}
 .tactil #hartaMare p{font-size:14px}.tactil :focus-visible{outline:none}.tactil #stare{background:var(--placa);padding:9px 11px;border-radius:12px;text-shadow:none;width:max-content}#prompt.are~#jos #indiciu{opacity:0}
@@ -190,7 +190,7 @@ body.inauntru.tactil #stare{background:none;box-shadow:none}
 <div id="bule"></div><div id="vorba"><strong></strong><span></span></div><div id="mesaje" role="status"></div>
 <button id="prompt" type="button"><kbd>Enter</kbd><span></span></button>
 <div id="efecte" aria-live="off"><div class="alcool"><span>Alcool <b></b></span><i><b></b></i></div><div class="iute"><span></span><i><b></b></i></div><div class="meniu"><span>Meniu Socului <b></b></span><i><b></b></i></div></div><div id="putere" aria-hidden="true"><b></b></div>
-<div id="degete"><button type="button" data-deg="sari">Sari</button><button type="button" data-deg="fuga">Galop</button></div>
+<div id="degete"><button type="button" data-deg="jos" hidden aria-label="Coboară repede"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 3v16M5 12.500l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Jos</button><button type="button" data-deg="sari">Sari</button><button type="button" data-deg="fuga">Galop</button></div>
 <div id="jos">
   <p id="indiciu"><b>W A S D</b> ca să mergi, <b>Shift</b> galop, <b>Spațiu</b> sari</p>
   <div id="bara" role="toolbar" aria-label="Comenzile calului">
@@ -212,10 +212,10 @@ body.inauntru.tactil #stare{background:none;box-shadow:none}
   <p>Turnul Altex (T pe hartă) se vede din tot orașul. Sus, pe acoperiș, te așteaptă un quest legendar. Cu zborul la maxim, curentul de aer de lângă turn te ridică până acolo cât ții apăsat pe zbor.</p>
   <p>După ce ajungi pe Marte, Brico Depôt de pe Calea Rahovei (B pe hartă) îți cere comenzi de la Altex. Pentru fiecare primești un material, iar cu 30 de materiale duse cu racheta construiești primul Altex de pe Marte. Ratonul nu le poate fura.</p>
   <p>Când ai colete în spinare poate apărea ratonul hoț. Lasă-l în urmă la galop, sari când sare el sau cabrează-te. Dacă te doboară, fuge cu toate coletele, dar le iei înapoi dacă îl prinzi.</p>
-  <p>Semnul mov e o comandă mitică: marfa e într-un TIR care merge prin oraș. Ajunge-l din urmă, sari în remorcă, ia lada mov din față și sari jos. Primești 300 XP.</p>
+  <p>Semnul mov e o comandă mitică: marfa e într-un TIR care merge prin oraș. Ajunge-l din urmă, sari în remorcă sau aterizează în ea din zbor, ia lada mov din față și sari jos. Primești 300 XP.</p>
   <p>Pe marginea drumului găsești energizant și cafea, care te fac mai iute, morcovi și alcool. Alcoolul îți strică mersul, iar la 3 ‰ urmează blackout.</p>
   <p>La fiecare nivel alegi ce antrenezi. Portbagajul te lasă să duci până la 10 comenzi, iar magnetul atrage ce găsești pe marginea drumului (îl oprești cu T sau din „Calul meu”). Când săritura ajunge la maxim, calul primește aripi și corn, iar zborul devine o a treia abilitate. Din aer poți ateriza și pe acoperișuri: pe fiecare clădire e ascunsă câte o surpriză, 12 în total.</p>
-  <p>Pe patru magazine sunt ecrane cu clipuri Caltex. Când ajungi sus, le arată playerul oficial TikTok, așa că ai nevoie de internet, iar TikTok vede că le-ai deschis.</p>
+  <p>Pe patru magazine sunt ecrane cu clipuri Caltex, iar pe Socului e unul cu alt clip. Când ajungi sus, le arată playerul oficial TikTok, așa că ai nevoie de internet, iar TikTok vede că le-ai deschis.</p>
   <p>Jocul se salvează singur: când îl deschizi din nou, continui din același loc, cu aceleași comenzi.</p>
   <h2>Mută salvarea pe alt aparat</h2>
   <div id="salvare"><p>Ia cu tine nivelul, potcoavele, calul personalizat, surprizele și comenzile, de pe telefon pe PC sau invers.</p>
@@ -231,16 +231,16 @@ body.inauntru.tactil #stare{background:none;box-shadow:none}
   <p id="detAcum"></p>
   <h2>Despre cal</h2>
   <p>Corpul, scheletul și mersurile pornesc de la <a href="https://blendswap.com/blend/28627" target="_blank" rel="noopener">Horse Rigged All Gaits</a> de fdoss001, licență CC0 1.0. Forma inițială este <a href="https://blendswap.com/blend/17172" target="_blank" rel="noopener">„Horse”</a> de Tarnyloo, licență <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Modelul a fost modificat pentru acest joc.</p>
-  <p>Texturile, coama, coada, statul, păscutul, cabrarea, săritura, scena și cele mai multe sunete sunt făcute pentru acest site. „Hus hus hus”, „faah” și muzica sunt tăiate din clipuri găsite pe internet, clipurile de pe ecrane sunt de pe pagina TikTok Altex România, iar siglele Altex, Media Galaxy, eMAG, Monster și Cargus aparțin firmelor lor.</p>
+  <p>Texturile, coama, coada, statul, păscutul, cabrarea, săritura, scena și cele mai multe sunete sunt făcute pentru acest site. „Hus hus hus”, „faah” și muzica sunt tăiate din clipuri găsite pe internet, clipurile de pe ecrane sunt de pe pagina TikTok Altex România, cel de pe Socului e de pe pagina TikTok @justmeheather, iar siglele Altex, Media Galaxy, eMAG, Monster și Cargus aparțin firmelor lor.</p>
   <p>Jocul e o glumă făcută de fani, fără scop comercial și fără nicio legătură cu aceste firme.</p>
   <h2 class="taste">Taste</h2>
   <p>O secundă adevărată e un minut în joc, deci o zi ține 24 de minute. În lista din dreapta, comenzile luate au bifă verde, iar cele cu ramă punctată sunt încă la magazin.</p>
-  <dl class="taste"><dt>W A S D</dt><dd>mergi și cotești (sau săgețile)</dd><dt>Shift</dt><dd>galop rapid</dd><dt>Spațiu</dt><dd>sari peste garduri și mașini; cu aripi, ține apăsat ca să zbori</dd><dt>Enter</dt><dd>vorbește cu un cal, ridică și livrează comanda</dd><dt>M</dt><dd>harta mare</dd><dt>1 – 5</dt><dd>alege comanda spre care te duce harta</dd><dt>Mouse</dt><dd>trage ca să privești în jur, rotița apropie</dd><dt>G</dt><dd>calul meu: culori, accesorii, abilități</dd><dt>P, C</dt><dd>paște, cabrează</dd><dt>N, B</dt><dd>tot sunetul, doar muzica</dd></dl>
+  <dl class="taste"><dt>W A S D</dt><dd>mergi și cotești (sau săgețile)</dd><dt>Shift</dt><dd>galop rapid</dd><dt>Spațiu</dt><dd>sari peste garduri și mașini; cu aripi, ține apăsat ca să zbori</dd><dt>S în aer</dt><dd>cazi mai repede (pe telefon, butonul Jos)</dd><dt>Enter</dt><dd>vorbește cu un cal, ridică și livrează comanda</dd><dt>M</dt><dd>harta mare</dd><dt>1 – 5</dt><dd>alege comanda spre care te duce harta</dd><dt>Mouse</dt><dd>trage ca să privești în jur, rotița apropie</dd><dt>G</dt><dd>calul meu: culori, accesorii, abilități</dd><dt>P, C</dt><dd>paște, cabrează</dd><dt>N, B</dt><dd>tot sunetul, doar muzica</dd></dl>
   <form method="dialog"><button type="button" data-muzica>Oprește muzica</button> <button autofocus>Închide</button></form>
 </dialog>
 <dialog id="garderoba" aria-label="Calul meu"><div class="panou"><header><h2>Calul meu</h2><button type="button" class="gata">Gata</button></header><nav class="file"></nav><div class="cuprins"></div></div></dialog>
 <dialog id="hartaMare"><canvas aria-label="Harta orașului"></canvas><form method="dialog"><p>Apasă pe hartă ca să-ți pui o destinație. <b class="g">!</b> vrea ceva <b class="r">!</b> caută ceva rar</p><button>Închide</button></form></dialog>
-<dialog id="clip" aria-label="Clip Caltex de pe TikTok"><div class="loc-clip"></div><form method="dialog"><p>Clip de pe pagina TikTok Altex România</p><button autofocus>Închide</button></form></dialog>
+<dialog id="clip" aria-label="Clip de pe TikTok"><div class="loc-clip"></div><form method="dialog"><p>Clip de pe pagina TikTok Altex România</p><button autofocus>Închide</button></form></dialog>
 <dialog id="nivel"><h2>Nivelul 2</h2><p>Alege ce antrenezi.</p><div>
   <button type="button" data-alege="viteza"><svg viewBox="0 0 48 48"><path d="M14 6v18a10 10 0 0 0 20 0V6h-7v18a3 3 0 0 1-6 0V6z" fill="#e7a552"/><path d="M2 34h12M0 40h20M6 46h10" stroke="#f4ecdc" stroke-width="3" stroke-linecap="round"/></svg><strong>Viteză</strong><span>galop mai rapid</span><i></i><kbd>1</kbd></button>
   <button type="button" data-alege="salt"><svg viewBox="0 0 48 48"><path d="M4 42Q24-14 44 42" fill="none" stroke="#e7a552" stroke-width="5" stroke-linecap="round" stroke-dasharray="7 8"/><path d="M16 46V30M32 46V30M12 34h24M12 41h24" stroke="#f4ecdc" stroke-width="3.5" stroke-linecap="round"/></svg><strong>Săritură</strong><span>sari mai sus și mai departe</span><i></i><kbd>2</kbd></button>
